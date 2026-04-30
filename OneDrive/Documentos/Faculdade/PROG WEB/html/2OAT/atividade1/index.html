@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Alunos - Prova</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sistema de Cadastro de Alunos</h1>
+        
+        <form id="alunoForm">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" required placeholder="Ex: Cristiano Ronaldo">
+            </div>
+
+            <div class="form-group">
+                <label for="matricula">Matrícula:</label>
+                <input type="number" id="matricula" required placeholder="Ex: 2023001">
+            </div>
+
+            <div class="form-group">
+                <label for="foto">Foto do Aluno:</label>
+                <input type="file" id="foto" accept="image/*" required>
+            </div>
+
+            <div class="actions">
+                <button type="submit" class="btn-save">Cadastrar Aluno</button>
+                <button type="button" id="btnLimpar" class="btn-clear">Limpar Todos os Registros</button>
+            </div>
+        </form>
+
+        <hr>
+
+        <h2>Alunos Cadastrados</h2>
+        <div id="listaAlunos" class="grid-alunos">
+           
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>
